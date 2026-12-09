@@ -570,15 +570,6 @@ footer img {
   aspect-ratio: 4 / 5;
 }
 
-.hero-visual .pebble--accent {
-  position: absolute;
-  top: -28px;
-  right: -24px;
-  width: 120px;
-  height: 120px;
-  border: 6px solid var(--shore);
-}
-
 .hero-visual .journal-specimen {
   position: absolute;
   left: 0;
@@ -647,6 +638,48 @@ footer img {
 
 .manifesto-grid .pebble { width: 100%; aspect-ratio: 5 / 6; }
 .manifesto-grid .pebble--round { aspect-ratio: 1; }
+
+/* Why PebbleBook exists */
+.why-section {
+  padding: 110px 40px;
+}
+
+.why-inner {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.why-photo { width: 100%; aspect-ratio: 1; }
+
+.why-text h2 {
+  font-size: clamp(32px, 3.8vw, 48px);
+  font-weight: 400;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  margin-bottom: 24px;
+}
+
+.why-text p {
+  font-family: var(--font-serif);
+  font-size: 20px;
+  line-height: 1.6;
+  color: var(--basalt);
+  margin-bottom: 20px;
+}
+
+.why-text p.meta-tag { font-family: var(--font-mono); font-size: 12px; color: var(--lichen); margin-bottom: 24px; }
+
+.why-text p.why-sign {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  color: var(--lichen);
+  margin-top: 28px;
+  margin-bottom: 0;
+}
 
 /* Routine section header with photo */
 .routine-intro {
@@ -719,7 +752,6 @@ footer img {
 
 @media (max-width: 820px) {
   .hero-visual { padding: 0 0 90px 0; width: 100%; max-width: 440px; margin: 0 auto; }
-  .hero-visual .pebble--accent { right: -6px; width: 96px; height: 96px; }
   .hero-visual .journal-specimen { width: 86%; }
 
   .pebble-trail { padding: 72px 20px 80px; }
@@ -731,6 +763,9 @@ footer img {
   .manifesto-grid .manifesto-inner { grid-column: 1 / -1; grid-row: 1; }
 
   .routine-intro { grid-template-columns: 1fr; gap: 32px; }
+  .why-section { padding: 80px 20px; }
+  .why-inner { grid-template-columns: 1fr; gap: 40px; }
+  .why-photo { max-width: 440px; margin: 0 auto; }
 
   .product-visual { width: 100%; max-width: 440px; margin: 0 auto; }
   .product-visual .journal-specimen { right: 0; width: 86%; }
