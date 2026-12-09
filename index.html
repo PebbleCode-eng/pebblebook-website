@@ -16,7 +16,7 @@
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,400&family=Spline+Sans+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,400&family=Spline+Sans+Mono:wght@400;500&display=swap" rel="stylesheet" />
 
   <!-- Shared CSS stylesheet -->
   <link rel="stylesheet" href="styles.css" />
@@ -56,7 +56,14 @@
       <a href="#signup" class="nav-cta hero-cta">Get Early Access</a>
     </div>
 
-    <!-- LIVE JOURNAL CARD SPECIMEN -->
+    <!-- HERO VISUAL: PEBBLE PHOTO + LIVE JOURNAL CARD -->
+    <div class="hero-visual">
+      <div class="pebble pebble--a pebble--hero">
+        <img src="assets/photos/golden-hour.jpg" alt="A mother bending down to a laughing little girl in golden evening light" />
+      </div>
+      <div class="pebble pebble--round pebble--accent">
+        <img src="assets/photos/river-rock-toddler.jpg" alt="Small bare feet standing on a river stone" loading="lazy" />
+      </div>
     <div class="journal-specimen">
       <div class="specimen-meta">
         <span class="child-pill nora">Nora</span>
@@ -64,6 +71,7 @@
       </div>
       <p class="specimen-entry">Fell asleep holding a wooden spoon. Would not be parted from it.</p>
       <svg class="specimen-pebble pebble-opacity" viewBox="0 0 40 32"><path d="M18.6 1.7c10.7-.7 19.9 4.4 19.2 12.6-.7 8.9-10.6 16.2-21.3 15.4C6.5 29 1 22.7 1.9 14.1 2.7 6.7 9.4 2.3 18.6 1.7z"/></svg>
+    </div>
     </div>
   </header>
 
@@ -87,21 +95,46 @@
     </div>
   </section>
 
+  <!-- PEBBLE TRAIL: SMALL MOMENTS -->
+  <section class="pebble-trail">
+    <div class="pebble-trail-inner">
+      <div class="pebble-trail-header">
+        <p class="meta-tag">Small moments</p>
+        <h2>The days are long. The details slip away fast.</h2>
+        <p>Sandy toes, a hand that still fits around one finger, the first wobbly steps. Each one a pebble worth keeping.</p>
+      </div>
+      <div class="pebble-row">
+        <div class="pebble pebble--b size-s drop hide-md"><img src="assets/photos/sandy-feet.jpg" alt="Small sandy feet among river pebbles" loading="lazy" /></div>
+        <div class="pebble pebble--a size-m lift"><img src="assets/photos/first-steps.jpg" alt="A toddler taking first steps, holding a parent's hands" loading="lazy" /></div>
+        <div class="pebble pebble--c size-l"><img src="assets/photos/little-hand.jpg" alt="A child's small hand resting on a parent's hand" loading="lazy" /></div>
+        <div class="pebble pebble--d size-m drop"><img src="assets/photos/rain-suit.jpg" alt="A toddler in a blue rain suit crouching on a forest path" loading="lazy" /></div>
+        <div class="pebble pebble--round size-s lift hide-md"><img src="assets/photos/stream-rock.jpg" alt="Bare feet on a rock in a stream" loading="lazy" /></div>
+      </div>
+    </div>
+  </section>
+
   <!-- MANIFESTO STRIP -->
   <section class="manifesto">
-    <div class="manifesto-inner">
-      <blockquote class="manifesto-quote">
-        “What was I like?”
-      </blockquote>
-      <p class="manifesto-sub">PebbleBook exists to answer the question every child eventually asks. Not milestone charts or photo dumps—just the real, tiny stories you thought you’d never forget.</p>
+    <div class="manifesto-grid">
+      <div class="pebble pebble--b"><img src="assets/photos/holding-hand.jpg" alt="A toddler holding a parent's hand on a path by the water" loading="lazy" /></div>
+      <div class="manifesto-inner">
+        <blockquote class="manifesto-quote">
+          “What was I like?”
+        </blockquote>
+        <p class="manifesto-sub">PebbleBook exists to answer the question every child eventually asks. Not milestone charts or photo dumps—just the real, tiny stories you thought you’d never forget.</p>
+      </div>
+      <div class="pebble pebble--round"><img src="assets/photos/beach-carry.jpg" alt="A father carrying his young son on the beach" loading="lazy" /></div>
     </div>
   </section>
 
   <!-- SHORT PREVIEW LINK TO HOW IT WORKS PAGE -->
   <section class="routine-section" style="max-width: 1200px; margin: 0 auto; padding: 96px 40px; background-color: #f2f1ed; border-radius: 24px;">
-    <div class="routine-header" style="margin-bottom: 48px; text-align: left;">
+    <div class="routine-intro">
+    <div class="routine-header" style="text-align: left;">
       <p class="meta-tag" style="font-family: 'Spline Sans Mono', monospace; font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase; color: #888; margin-bottom: 12px;">Simple & Guilt-Free</p>
-      <h2 style="font-family: 'Familjen Grotesk', sans-serif; font-size: 36px; font-weight: 500; color: #1a1a1a; margin: 0;">Built for real life with children.</h2>
+      <h2 style="font-family: 'Familjen Grotesk', sans-serif; font-size: 36px; font-weight: 400; color: #1a1a1a; margin: 0;">Built for real life with children.</h2>
+    </div>
+      <div class="pebble pebble--d"><img src="assets/photos/boots.jpg" alt="A child's small boots standing between a parent's boots" loading="lazy" /></div>
     </div>
 
     <!-- 3-COLUMN GRID -->
@@ -109,19 +142,19 @@
       
       <div class="routine-step">
         <span class="routine-num" style="font-family: 'Spline Sans Mono', monospace; font-size: 14px; color: #888; display: block; margin-bottom: 12px;">01</span>
-        <h4 style="font-family: 'Familjen Grotesk', sans-serif; font-size: 20px; font-weight: 600; color: #1a1a1a; margin-bottom: 8px;">Open in the dark</h4>
+        <h4 style="font-family: 'Familjen Grotesk', sans-serif; font-size: 20px; font-weight: 400; color: #1a1a1a; margin-bottom: 8px;">Open in the dark</h4>
         <p style="font-size: 15px; line-height: 1.6; color: #555; margin: 0;">No bright displays or noisy dashboards. Designed specifically for tired parents holding a sleeping child with one hand.</p>
       </div>
 
       <div class="routine-step">
         <span class="routine-num" style="font-family: 'Spline Sans Mono', monospace; font-size: 14px; color: #888; display: block; margin-bottom: 12px;">02</span>
-        <h4 style="font-family: 'Familjen Grotesk', sans-serif; font-size: 20px; font-weight: 600; color: #1a1a1a; margin-bottom: 8px;">Write or take a prompt</h4>
+        <h4 style="font-family: 'Familjen Grotesk', sans-serif; font-size: 20px; font-weight: 400; color: #1a1a1a; margin-bottom: 8px;">Write or take a prompt</h4>
         <p style="font-size: 15px; line-height: 1.6; color: #555; margin: 0;">Write a quick sentence about today. Blank? Take an age-appropriate question like, <em>“What did Finn insist on wearing today?”</em></p>
       </div>
 
       <div class="routine-step">
         <span class="routine-num" style="font-family: 'Spline Sans Mono', monospace; font-size: 14px; color: #888; display: block; margin-bottom: 12px;">03</span>
-        <h4 style="font-family: 'Familjen Grotesk', sans-serif; font-size: 20px; font-weight: 600; color: #1a1a1a; margin-bottom: 8px;">Zero blank-page shame</h4>
+        <h4 style="font-family: 'Familjen Grotesk', sans-serif; font-size: 20px; font-weight: 400; color: #1a1a1a; margin-bottom: 8px;">Zero blank-page shame</h4>
         <p style="font-size: 15px; line-height: 1.6; color: #555; margin: 0;">PebbleBook never displays red warning badges or streak counters. Missed three weeks? Pick right back up whenever you have 30 seconds.</p>
       </div>
 
@@ -129,7 +162,7 @@
 
     <!-- BUTTON -->
     <div style="text-align: center; margin-top: 64px;">
-      <a href="how-it-works.html" class="nav-cta hero-cta" style="display: inline-block; background-color: #222523; color: #fff; padding: 16px 32px; border-radius: 999px; text-decoration: none; font-weight: 500; font-size: 15px;">See how PebbleBook works →</a>
+      <a href="how-it-works.html" class="nav-cta hero-cta" style="display: inline-block; background-color: #222523; color: #fff; padding: 16px 32px; border-radius: 999px; text-decoration: none; font-weight: 400; font-size: 15px;">See how PebbleBook works →</a>
     </div>
   </section>
 
@@ -142,6 +175,8 @@
         <p>Months later, read back through your entries and discover sentences you had completely forgotten writing.</p>
         <p>When you're ready, generate a beautifully crafted heirloom volume straight from the app to sit on your family bookshelf.</p>
       </div>
+      <div class="product-visual">
+        <div class="pebble pebble--c"><img src="assets/photos/memory-book.jpg" alt="A parent and child looking through a family photo book" loading="lazy" /></div>
       <div class="journal-specimen card-alt-bg">
         <div class="specimen-meta">
           <span class="child-pill lea">Lea</span>
@@ -151,12 +186,18 @@
         <p class="specimen-entry">“When I'm big, will you be small?”</p>
         <svg class="specimen-pebble pebble-opacity" viewBox="0 0 40 32"><path d="M20.4 1.6c9.6-.4 17.8 5.4 17.9 13.4.1 8.6-7.8 15.3-18.4 15.3S1.7 23.9 2 15.3C2.3 7 10.9 2 20.4 1.6z"/></svg>
       </div>
+      </div>
     </div>
   </section>
 
   <!-- WAITLIST SIGNUP -->
   <section class="signup-section" id="signup">
     <div class="signup-inner">
+      <div class="signup-pebbles" aria-hidden="true">
+        <div class="pebble pebble--a"><img src="assets/photos/pebbles.jpg" alt="" loading="lazy" /></div>
+        <div class="pebble pebble--c big"><img src="assets/photos/pebble-stack.jpg" alt="" loading="lazy" /></div>
+        <div class="pebble pebble--round"><img src="assets/photos/grown-feet.jpg" alt="" loading="lazy" /></div>
+      </div>
       <h2>start saving the pebbles.</h2>
       <p>PebbleBook launches on iOS and Android in Fall 2026. Join our private waitlist for early access.</p>
       
