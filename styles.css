@@ -940,3 +940,15 @@ footer img {
   .products-steps { padding: 0 20px 80px; }
   .story-header { padding-top: 120px; }
 }
+
+/* ─── TOPIC PILLS ─── */
+.topic-pill {
+  padding: 4px 14px;
+  border-radius: 999px;
+  font-size: 13px;
+  background: var(--chalk);
+  border: 1px solid var(--silt);
+  color: var(--basalt);
+}
+.topic-pill.picked { background: var(--field-sky); border-color: var(--field-sky); }
+.pills-group { flex-wrap: wrap; }
